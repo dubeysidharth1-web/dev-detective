@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Dev-Detective — GitHub Profile Search</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Dev-Detective</h1>
+
+    <form id="search-form" aria-label="GitHub user search">
+      <input id="username-input" placeholder="Search GitHub username (e.g. octocat)" aria-label="username" />
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="battle-toggle">
+      <label><input id="battle-checkbox" type="checkbox" /> Enable Battle Mode (compare two users)</label>
+    </div>
+
+    <form id="battle-form" aria-label="GitHub battle search" style="display:none; margin-top:12px;">
+      <input id="username-a" placeholder="Username A (e.g. octocat)" />
+      <input id="username-b" placeholder="Username B (e.g. torvalds)" />
+      <button id="battle-btn" type="button">Compare</button>
+    </form>
+
+    <div id="status" class="status" aria-live="polite"></div>
+
+    <section id="profile-container" class="profile-container"></section>
+
+    <footer class="help">Tip: Set a Personal Access Token in localStorage key <code>GITHUB_PAT</code> to increase rate limits.</footer>
+  </main>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

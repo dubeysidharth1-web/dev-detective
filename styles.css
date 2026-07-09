@@ -1,0 +1,26 @@
+:root{--bg:#f6f8fb;--card:#fff;--muted:#6b7280;--accent:#0f4c81}
+*{box-sizing:border-box;font-family:Inter,Segoe UI,Roboto,system-ui,Arial}
+body{margin:0;background:var(--bg);color:#0b1220}
+.container{max-width:860px;margin:40px auto;padding:20px}
+h1{margin:0 0 18px;font-size:1.6rem}
+form{display:flex;gap:8px;margin-bottom:12px}
+input{flex:1;padding:10px;border:1px solid #d1d5db;border-radius:6px}
+button{padding:10px 14px;border-radius:6px;border:0;background:var(--accent);color:#fff;cursor:pointer}
+.status{min-height:28px;margin-bottom:12px;color:var(--muted)}
+.profile-container{background:var(--card);border-radius:10px;padding:18px;box-shadow:0 6px 18px rgba(16,24,40,.06)}
+.profile{display:flex;gap:16px}
+.avatar{width:96px;height:96px;border-radius:8px;object-fit:cover}
+.meta{flex:1}
+.meta h2{margin:0 0 6px}
+.meta p{margin:0;color:var(--muted)}
+.repos{margin-top:14px}
+.repo{padding:8px 10px;border-radius:6px;background:#f8fafc;margin-bottom:8px}
+.repo a{color:var(--accent);font-weight:600;text-decoration:none}
+.winner{border:2px solid #10b981;padding:8px;border-radius:8px}
+.loser{border:2px solid #ef4444;padding:8px;border-radius:8px}
+.error{color:#9b1c1c}
+.spinner{display:inline-block;width:20px;height:20px;border:3px solid #d1d5db;border-top-color:var(--accent);border-radius:50%;animation:spin .85s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.help{margin-top:14px;color:var(--muted);font-size:.9rem}
+
+@media (max-width:560px){.profile{flex-direction:column;align-items:center}.avatar{width:80px;height:80px}}
